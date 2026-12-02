@@ -26,6 +26,11 @@ Here is the list of problems implemented in standard, readable C suitable for 1s
 | 4 | **Min Stack Design** | [`4_min_stack.c`](4_min_stack.c) | Stack Data Structure | $O(1)$ | $O(N)$ |
 | 5 | **Valid Parentheses Checker** | [`5_valid_parentheses.c`](5_valid_parentheses.c) | Stack Application | $O(N)$ | $O(N)$ |
 | 6 | **Reverse Singly Linked List** | [`6_reverse_linked_list.c`](6_reverse_linked_list.c) | Linked List (3 Pointers) | $O(N)$ | $O(1)$ |
+| 7 | **AVL Tree Check & Kth Smallest** | [`7_avl_tree.c`](7_avl_tree.c) | AVL Tree / BST | $O(N^2)$ / $O(N)$ | $O(H)$ |
+| 8 | **Fibonacci using DP** | [`8_fibonacci.c`](8_fibonacci.c) | Dynamic Programming | $O(N)$ | $O(N)$ |
+| 9 | **Red-Black Tree** | [`9_red_black_tree.c`](9_red_black_tree.c) | Balanced Search Tree | $O(\log N)$ | $O(N)$ |
+| 10 | **Matrix Chain Multiplication** | [`10_matrix_chain.c`](10_matrix_chain.c) | Dynamic Programming | $O(N^3)$ | $O(N^2)$ |
+| 11 | **Longest Common Subsequence** | [`11_lcs.c`](11_lcs.c) | Dynamic Programming | $O(NM)$ | $O(NM)$ |
 
 ---
 
@@ -60,6 +65,30 @@ Here is the list of problems implemented in standard, readable C suitable for 1s
 - **File:** `6_reverse_linked_list.c`
 - **Problem:** Reverse the direction of a singly linked list and return the new head pointer.
 - **Approach:** Iterative 3-pointer technique (`prev`, `curr`, `nextNode`) reversing pointers in a single pass.
+
+### 7. AVL Tree Check & Kth Smallest
+- **File:** `7_avl_tree.c`
+- **Problem:** Check whether a binary tree satisfies AVL conditions and find its kth smallest element.
+- **Approach:** Height and BST-order validation with inorder traversal for kth smallest element.
+
+### 8. Fibonacci using Memoization and Tabulation
+- **File:** `8_fibonacci.c`
+- **Problem:** Compute the nth Fibonacci number using top-down and bottom-up dynamic programming.
+
+### 9. Red-Black Tree
+- **File:** `9_red_black_tree.c`
+- **Problem:** Implement insertion, deletion, search, inorder traversal, and colored tree display.
+- **Approach:** Standard Red-Black Tree rotations and balancing fix-up operations.
+
+### 10. Matrix Chain Multiplication
+- **File:** `10_matrix_chain.c`
+- **Problem:** Find the minimum scalar multiplications and recover an optimal parenthesization.
+- **Output for the given dimensions:** Minimum cost `15125`.
+
+### 11. Longest Common Subsequence
+- **File:** `11_lcs.c`
+- **Problem:** Find the LCS length and print one valid LCS for two strings.
+- **Sample output:** Length `4`, LCS `GTAB`.
 
 ---
 
